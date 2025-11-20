@@ -21,5 +21,4 @@
 - Learning rate: 0.001
 - Export: TensorFlow Lite (Floating point)
 
-/Author
-Chael Beltran
+Author - Chael Beltran
